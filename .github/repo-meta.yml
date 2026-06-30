@@ -1,0 +1,21 @@
+# GitHub repository metadata
+# These topics appear on the GitHub repo page under the description.
+
+topics:
+  - secure-boot
+  - uefi
+  - shim
+  - grub
+  - efi
+  - bootloader
+  - kubuntu
+  - ubuntu
+  - linux
+  - mok
+  - sbsigntool
+  - firmware
+  - esp
+  - clone-disk
+  - secureboot
+  - microsoft-signed
+  - canonical

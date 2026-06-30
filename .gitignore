@@ -1,0 +1,13 @@
+# Temp files from signature extraction
+/tmp/
+*.sig
+sig.der
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Editor files
+*.swp
+*.swo
+*~

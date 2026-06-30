@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64">
+  <rect width="64" height="64" rx="12" fill="#0d1117"/>
+  <path d="M32 8 L52 18 L52 34 C52 46 42 54 32 58 C22 54 12 46 12 34 L12 18 Z" fill="#22c55e" stroke="#0d1117" stroke-width="1.5"/>
+  <path d="M32 14 L46 21 L46 34 C46 43 39 49 32 53 C25 49 18 43 18 34 L18 21 Z" fill="none" stroke="#0d1117" stroke-width="2"/>
+  <circle cx="32" cy="30" r="5" fill="none" stroke="#0d1117" stroke-width="2.5"/>
+  <path d="M27 38 L37 48 M37 38 L27 48" stroke="#0d1117" stroke-width="2.5" stroke-linecap="round"/>
+  <text x="32" y="62" font-family="monospace" font-size="6" fill="#8b949e" text-anchor="middle">SECURE BOOT</text>
+</svg>
